@@ -7,7 +7,6 @@ Hello! I'm Discola, a passionate Roblox scripter with 2 years of experience. I s
 I have extensive knowledge in the following areas of Roblox scripting:
 - **User Interface (UI) Design**: Crafting intuitive and appealing interfaces.
 - **Game Mechanics**: Implementing complex game logic and mechanics.
-- **Animation**: Creating smooth and realistic animations.
 - **Datastores**: Efficiently storing and retrieving player data.
 - **Pathfinding**: Developing intelligent NPC movements.
 - **Physics**: Simulating realistic physical interactions.
