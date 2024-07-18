@@ -1,7 +1,7 @@
 # 🎮 Roblox Scripting Portfolio
 
 ## About Me
-Hello! I'm [Your Name], a passionate Roblox scripter with 2 years of experience. I specialize in creating engaging and interactive games, focusing on various aspects of Roblox scripting to provide the best gaming experience.
+Hello! I'm Discola, a passionate Roblox scripter with 2 years of experience. I specialize in creating engaging and interactive games, focusing on various aspects of Roblox scripting to provide the best gaming experience.
 
 ## 🔧 Skills and Expertise
 I have extensive knowledge in the following areas of Roblox scripting:
