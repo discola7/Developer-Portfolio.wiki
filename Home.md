@@ -24,10 +24,6 @@ I have extensive knowledge in the following areas of Roblox scripting:
 ![image](https://github.com/user-attachments/assets/0d27e839-1f3e-41c6-877b-0481d4bf2784)
 
 
-- **Multiplayer**: Designing systems for seamless multiplayer experiences.
-- **Sound and Music**: Adding immersive audio to games.
-- **Visual Effects**: Enhancing gameplay with stunning visual effects.
-
 ### 🚫 Limitations
 While I am proficient in many aspects of Roblox scripting, there are a few areas I do not specialize in:
 - **Gun Systems**: I do not create scripts for gun mechanics.
