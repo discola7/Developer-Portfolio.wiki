@@ -9,6 +9,8 @@ I have extensive knowledge in the following areas of Roblox scripting:
 ![image](https://github.com/user-attachments/assets/8d29271b-82e4-4eaf-95fc-6194860a5d1e)
 
 - **Game Mechanics**: Implementing complex game logic and mechanics.
+![image](https://github.com/user-attachments/assets/d01b6342-c53a-4a9a-b981-97f8ded98611)
+
 - **Datastores**: Efficiently storing and retrieving player data.
 - **Pathfinding**: Developing intelligent NPC movements.
 - **Physics**: Simulating realistic physical interactions.
