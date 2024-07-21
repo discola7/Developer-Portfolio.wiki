@@ -13,7 +13,13 @@ I have extensive knowledge in the following areas of Roblox scripting:
 ![image](https://github.com/user-attachments/assets/d01b6342-c53a-4a9a-b981-97f8ded98611)
 
 - **Datastores**: Efficiently storing and retrieving player data.
+![image](https://github.com/user-attachments/assets/d8d9bd31-2624-4ee2-8e75-5d93282705aa)
+
+
 - **Pathfinding**: Developing intelligent NPC movements.
+![image](https://github.com/user-attachments/assets/054fe3ca-d5c9-4db5-b3bb-2a522c475737)
+
+
 - **Physics**: Simulating realistic physical interactions.
 - **Multiplayer**: Designing systems for seamless multiplayer experiences.
 - **Sound and Music**: Adding immersive audio to games.
